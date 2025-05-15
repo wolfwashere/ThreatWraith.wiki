@@ -72,4 +72,4 @@ python3 main.py --scenario scenarios/persistence.yml --train --ghost
 
 ---
 
-Next: [Web UI](https://github.com/YOUR_USERNAME/ThreatWraith/wiki/Web-UI)
+Next: [Web UI](https://github.com/wolfwashere/ThreatWraith/wiki/Web-UI)
