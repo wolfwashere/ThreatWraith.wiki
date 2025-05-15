@@ -68,4 +68,4 @@ After filling out the form:
 
 ---
 
-Next: [Ghost Mode](https://github.com/YOUR_USERNAME/ThreatWraith/wiki/Ghost-Mode)
+Next: [Ghost Mode](https://github.com/wolfwashere/ThreatWraith/wiki/Ghost-Mode)
