@@ -68,4 +68,4 @@ python3 main.py --scenario scenarios/your_file.yml
 
 ---
 
-Next: [Training Mode](https://github.com/YOUR_USERNAME/ThreatWraith/wiki/Training-Mode)
+Next: [Training Mode](https://github.com/wolfwashere/ThreatWraith/wiki/Training-Mode)
