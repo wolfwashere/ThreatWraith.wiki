@@ -6,10 +6,10 @@ This wiki provides guidance on using the tool, writing custom scenarios, and gen
 
 ## 📚 Wiki Pages
 
-- [Scenario Format](https://github.com/YOUR_USERNAME/ThreatWraith/wiki/Scenario-Format)
-- [Training Mode](https://github.com/YOUR_USERNAME/ThreatWraith/wiki/Training-Mode)
-- [Web UI](https://github.com/YOUR_USERNAME/ThreatWraith/wiki/Web-UI)
-- [Ghost Mode](https://github.com/YOUR_USERNAME/ThreatWraith/wiki/Ghost-Mode)
+- [Scenario Format](https://github.com/wolfwashere/ThreatWraith/wiki/Scenario-Format)
+- [Training Mode](https://github.com/wolfwashere/ThreatWraith/wiki/Training-Mode)
+- [Web UI](https://github.com/wolfwashere/ThreatWraith/wiki/Web-UI)
+- [Ghost Mode](https://github.com/wolfwashere/ThreatWraith/wiki/Ghost-Mode)
 
 ## ⚡ Core Features
 
@@ -27,4 +27,4 @@ This wiki provides guidance on using the tool, writing custom scenarios, and gen
 - Detection engineers tuning rules
 - Forensics instructors building CTFs
 
-Ready to get hands-on? Start with [Scenario Format](https://github.com/YOUR_USERNAME/ThreatWraith/wiki/Scenario-Format).
+Ready to get hands-on? Start with [Scenario Format](https://github.com/wolfwashere/ThreatWraith/wiki/Scenario-Format).
